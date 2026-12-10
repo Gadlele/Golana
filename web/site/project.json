@@ -6,7 +6,7 @@
   "lead": "The FM-1 as a single, deep analog-style synthesizer: two oscillators, five filters, two envelopes, two LFOs, a patch bay, an arpeggiator and a step sequencer. Every page draws what it does.",
   "repo": "https://github.com/Gadlele/Golana",
   "rescue": "GOLANA USB RESCUE",
-  "fonts": "https://fonts.googleapis.com/css2?family=DotGothic16&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap",
+  "fonts": "https://gadlele.github.io/fonts/fonts.css",
   "theme": "--bg: #0e1118; --panel: #171b25; --rule: #2a303d; --text: #e8e6e1; --mid: #969cac; --accent: #ffb547; --on-accent: #1a1206; --glow: rgba(255, 181, 71, .16); --warn: #ff805c; --warn-bg: rgba(255, 128, 92, .07); --err: #ff7a6b; --good: #5cceaa; --body: 'IBM Plex Sans', system-ui, sans-serif; --display: DotGothic16, 'IBM Plex Mono', monospace; --mono: 'IBM Plex Mono', ui-monospace, monospace; --stripes-h: 30px;",
   "h1_track": ".08em",
   "h1_extra": "text-transform: uppercase; font-weight: 400;",
